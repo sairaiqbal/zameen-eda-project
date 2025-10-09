@@ -5,17 +5,6 @@
 This project explores real estate listings data from Zameen.com to uncover insights about property prices, areas, and city-wise trends across Pakistan.
 The dataset was cleaned, processed, and analyzed using Python to identify factors influencing property prices.
 
-zameen-eda-project/
-├── data/
-│   └── Zameen.com.xlsx               # Raw dataset
-├── notebook/
-│   └── zameen_eda_final.ipynb        # Main analysis notebook
-├── outputs/
-│   └── visuals/                      # Generated plots and figures
-├── report/
-│   └── Zameen_EDA_Insights_Report.pdf # Final report
-└── README.md
-
 🧠 Key Steps in Analysis
 
 Data Cleaning:
